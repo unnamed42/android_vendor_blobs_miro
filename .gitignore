@@ -1,0 +1,8 @@
+# 二进制产物由 extract-kernel-artifacts.sh 从原厂固件生成，不入库
+/kernel
+/dtbo.img
+/dtb/*.dtb
+/vendor_dlkm/*.ko
+/vendor_dlkm/modules.load
+/system_dlkm/
+/vendor_ramdisk/
